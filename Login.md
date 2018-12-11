@@ -1,3 +1,3 @@
 # Masuk ke Aplikasi
 
-Jika pnegguna akan memasuki _Apps_ untuk pertama kali, pengguna harus melakukan konfirmasi akun melalui akun _email_ pengguna masing-masing yang terdaftar. Link konfirmasi akan dikirimkan melalui _email_ oleh firebase sebagai _cloud database_ pengguna. 
+Jika pnegguna akan memasuki _Apps_ untuk pertama kali, pengguna harus melakukan konfirmasi akun melalui akun _email_ pengguna masing-masing yang terdaftar. Link konfirmasi akan dikirimkan melalui _email_ oleh firebase sebagai _realtime database_ pengguna. 
