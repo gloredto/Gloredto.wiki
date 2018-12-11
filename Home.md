@@ -2,7 +2,7 @@
 # **MapIT Social Media**
 ### _"Map your Friendships"_
 
-MapIT sosial media hadir untuk kamu yang ingin terus _keep up_ dengan status dan lokasi terupdate teman-teman kamu. 
+MapIT sosial media hadir untuk kamu yang ingin terus _keep up to date_ dengan status dan lokasi terkini dari teman-teman kamu. 
 Dimana kamu bisa lihat lokasi mereka di peta dan status terupdate yang mereka bagikan di berandamu.
 
 
