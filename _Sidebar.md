@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Wiki MapIT](https://github.com/gloredto/Gloredto/wiki/Wiki-MapIT)
+* [MapIT](https://github.com/gloredto/Gloredto/wiki)
 * [Getting Started](https://github.com/gloredto/Gloredto/wiki/Getting-Started)
 
 **Apps Feature**
