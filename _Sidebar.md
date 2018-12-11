@@ -10,5 +10,5 @@
 * [Profile](https://github.com/gloredto/Gloredto/wiki/Profile)
 * [Maps](https://github.com/gloredto/Gloredto/wiki/Maps)
 * [Status](https://github.com/gloredto/Gloredto/wiki/Status)
-* [Home](https://github.com/gloredto/Gloredto/wiki)
+* [Home](https://github.com/gloredto/Gloredto/wiki/Display-Home)
 * [About](https://github.com/gloredto/Gloredto/wiki/About)
