@@ -1,3 +1,3 @@
 ## Bagaimana MapIT bekerja
 
-MapIT bekerja dengan cara menampilkan data pada database aplikasi, kedalam tampilan aplikasi seperi _Pin_ atau _Tag_ pada Menu _Map_ dan Kolom Status. Data pada database berupa data user seperti nama, _password_, dan tanggal lahir. Kemudian ada juga data seperti Status dan Lokasi pengguna yang menjadi inti dari fungsi sosial media aplikasi ini. Database di-_update_ secara _realtime_ setiap ada pembaruan dari user baik itu profil, lokasi, maupun status.
+MapIT bekerja dengan cara menampilkan data pada database aplikasi, kedalam tampilan aplikasi seperi _Pin_ atau _Tag_ pada Menu _Map_ dan Kolom Status. Data pada _database_ berupa data user seperti nama, _password_, dan tanggal lahir. Kemudian ada juga data seperti Status dan Lokasi pengguna yang menjadi inti dari fungsi sosial media aplikasi ini. Database di-_update_ secara _realtime_ setiap ada pembaruan dari user baik itu profil, lokasi, maupun status.
