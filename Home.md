@@ -1,4 +1,4 @@
-![](https://github.com/gloredto/Gloredto/blob/master/app/src/main/res/drawable/logomapitpeta.png)
+![](https://github.com/gloredto/Gloredto/blob/477549265bf043cafe2f48dc9bdc0bf502c5aaf2/logomapitpeta.png?raw=true)
 # **MapIT Social Media**
 ### _"Map your Friendships"_
 
